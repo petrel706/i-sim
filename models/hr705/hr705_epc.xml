@@ -1,0 +1,19 @@
+<mujoco model="HR705 EPC contact test">
+  <include file="hr705_cad_photo.xml"/>
+  <asset>
+    <texture type="skybox" builtin="gradient" width="512" height="512" rgb1=".045 .08 .13" rgb2=".22 .28 .36"/>
+    <texture type="2d" name="grid" builtin="checker" mark="edge" width="512" height="512" rgb1=".12 .165 .22" rgb2=".13 .17 .23" markrgb=".25 .33 .42"/>
+    <material name="floor" texture="grid" texrepeat="2 2" texuniform="true" specular=".15"/>
+  </asset>
+  <worldbody>
+    <geom type="plane" size="0 0 .02" pos="0 0 -.053" material="floor" contype="0" conaffinity="0"/>
+    <geom name="epc_obstacle" type="box" pos=".48 -.53 1.345" size=".092 .095 .032" rgba="1 .38 .09 1"/>
+    <light pos="1 -2 3" dir="-.3 .55 -1"/>
+  </worldbody>
+  <visual>
+    <rgba haze=".16 .205 .28 1" />
+    <map fogstart="2" fogend="5" zfar="20" />
+    <global azimuth="204" elevation="-14" fovy="39"/>
+    <headlight ambient=".45 .46 .49" diffuse=".5 .5 .5"/>
+  </visual>
+</mujoco>

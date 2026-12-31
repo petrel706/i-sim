@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+packages/
+runtime/
+MUJOCO_LOG.TXT
+*.zip
+config/joint_settings.json
+windows/wheels/
+windows/reference/
+windows/evidence/
+windows/samples/
+*.zip.sha256
+
+# Local development assets and private diagnostics
+local/
+docs/EPC接口交集.md
+docs/*.png
+docs/*.mp4
+*.log
+.env
+.env.*
+*.pem
+*.key

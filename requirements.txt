@@ -1,0 +1,4 @@
+mujoco==4.2.0
+numpy==2.5.5
+PySide6-Essentials==6.9.3
+av==16.1.0

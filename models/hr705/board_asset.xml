@@ -1,0 +1,10 @@
+<mujoco model="board">
+  <statistic center="0 0 .05" extent=".6"/>
+  <visual><global azimuth="137" elevation="-34"/></visual>
+  <asset><texture type="skybox" builtin="gradient" width="64" height="64" rgb1=".05 .09 .14" rgb2=".21 .28 .34"/></asset>
+  <worldbody>
+    <light pos="0 0 1.5"/>
+    <geom type="plane" size="1 1 .01" pos="0 0 -.03" rgba=".11 .17 .24 1"/>
+    <body><include file="board.xml"/></body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,19 @@
+<mujocoinclude>
+  <geom type="box" size=".137 .174 .005" rgba=".035 .49 .27 1"/>
+  <replicate count="2" offset=".234 0 0">
+    <replicate count="2" offset="0 .306 0">
+      <geom type="cylinder" size=".01 .002" pos="-.117 -.153 .006" rgba=".93 .69 .2 1"/>
+    </replicate>
+  </replicate>
+  <replicate count="12" offset="0 .021 0">
+    <geom type="box" size=".013 .006 .002" pos=".115 -.12 .006" rgba=".92 .7 .16 1"/>
+    <geom type="box" size=".056 .001 .001" pos=".056 -.12 .005" rgba=".15 .73 .4 1"/>
+  </replicate>
+  <geom type="box" size=".05 .05 .009" pos="0 0 .014" rgba=".08 .12 .18 1"/>
+  <replicate count="4" offset="0 .055 0">
+    <geom type="box" size=".021 .017 .013" pos="-.085 -.082 .018" rgba=".12 .18 .23 1"/>
+  </replicate>
+  <replicate count="3" offset=".044 0 0">
+    <geom type="cylinder" size=".015 .019" pos="-.025 .107 .024" rgba=".69 .77 .83 1"/>
+  </replicate>
+</mujocoinclude>

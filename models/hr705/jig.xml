@@ -1,0 +1,11 @@
+<mujocoinclude>
+  <geom type="box" size=".24 .18 .02" rgba=".10 .22 .3 1"/>
+  <replicate count="2" offset=".38 0 0">
+    <geom type="box" pos="-.19 0 .055" size=".041 .16 .035" rgba=".05 .5 .55 1"/>
+    <replicate count="2" offset="0 .23 0">
+      <geom type="cylinder" pos="-.19 -.115 .095" size=".018 .008" rgba=".6 .68 .75 1"/>
+    </replicate>
+  </replicate>
+  <geom type="cylinder" pos="0 0 .04" size=".11 .023" rgba=".48 .6 .7 1"/>
+  <geom type="cylinder" pos="0 0 .08" size=".042 .05" rgba=".16 .19 .23 1"/>
+</mujocoinclude>

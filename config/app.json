@@ -1,0 +1,147 @@
+{
+  "fps": 30,
+  "max_render_width": 1440,
+  "max_render_height": 1080,
+  "output": "output",
+  "initial": "hr705",
+  "scenes": [
+    {
+      "id": "hr705",
+      "name": "HR705 双臂机器人",
+      "category": "本体演示",
+      "file": "models/hr705/hr705_demo.xml",
+      "distance": 3.12,
+      "home": "home",
+      "group": "机器人"
+    },
+    {
+      "id": "hr705_cad",
+      "name": "HR705 动力学",
+      "category": "CAD · 重力与关节伺服（估算）",
+      "file": "models/hr705/hr705_cad_photo.xml",
+      "distance": 3.12,
+      "home": "home",
+      "group": "机器人"
+    },
+    {
+      "id": "humanoid",
+      "name": "人形机器人",
+      "category": "多关节",
+      "file": "models/samples/humanoid.xml",
+      "distance": 3.05,
+      "group": "机器人"
+    },
+    {
+      "id": "arm26",
+      "name": "肌腱驱动手臂",
+      "category": "执行器",
+      "file": "models/samples/arm26.xml",
+      "group": "官方示例"
+    },
+    {
+      "id": "car",
+      "name": "差速小车",
+      "category": "移动平台",
+      "file": "models/samples/car.xml",
+      "distance": 0.58,
+      "group": "官方示例"
+    },
+    {
+      "id": "slider_crank",
+      "name": "曲柄滑块",
+      "category": "传动机构",
+      "file": "models/samples/slider_crank.xml",
+      "group": "官方示例"
+    },
+    {
+      "id": "roman",
+      "name": "石拱桥",
+      "category": "接触动力学",
+      "file": "models/samples/roman.xml",
+      "group": "官方示例"
+    },
+    {
+      "id": "conveyor",
+      "name": "传送带抓取",
+      "category": "工位预演",
+      "file": "models/hr705/conveyor.xml",
+      "distance": 3.28,
+      "home": "home",
+      "group": "工业场景",
+      "station": "conveyor"
+    },
+    {
+      "id": "assembly",
+      "name": "部件装配",
+      "category": "工位预演",
+      "file": "models/hr705/assembly.xml",
+      "distance": 3.28,
+      "home": "home",
+      "group": "工业场景",
+      "station": "assembly"
+    },
+    {
+      "id": "pcb",
+      "name": "PCB 装配",
+      "category": "工位预演",
+      "file": "models/hr705/pcb.xml",
+      "distance": 3.28,
+      "home": "home",
+      "group": "工业场景",
+      "station": "pcb"
+    },
+    {
+      "id": "jig",
+      "name": "定位夹具",
+      "category": "工装",
+      "group": "工装",
+      "file": "models/hr705/jig_asset.xml",
+      "distance": 0.84
+    },
+    {
+      "id": "board",
+      "name": "PCB 电路板",
+      "category": "物料",
+      "group": "物料",
+      "file": "models/hr705/board_asset.xml",
+      "distance": 0.84
+    },
+    {
+      "id": "hr705_epc",
+      "name": "HR705 碰撞联调",
+      "category": "动力学 · 障碍物与双向反馈",
+      "file": "models/hr705/hr705_epc.xml",
+      "distance": 3.15,
+      "home": "home",
+      "group": "机器人"
+    }
+  ],
+  "feedback": {
+    "bind": "127.0.0.1",
+    "port": 18705,
+    "sender": "127.0.0.1",
+    "timeout_s": 0.5
+  },
+  "epc": {
+    "ip": "127.0.0.1",
+    "port": 25000,
+    "hz": 10,
+    "timeout_s": 1.0,
+    "unit": "deg",
+    "sdk": "auto",
+    "verified_names": [],
+    "group_names": {
+      "0": "QUGAN4",
+      "1": "RIGHT",
+      "2": "LEFT",
+      "3": "HEAD"
+    }
+  },
+  "bridge": {
+    "bind": "127.0.0.1",
+    "peer": "127.0.0.1",
+    "prefix": 24,
+    "port": 18706,
+    "timeout_s": 2.0
+  }
+}

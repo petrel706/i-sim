@@ -1,0 +1,12 @@
+<mujoco model="HR705 assembly preview">
+  <include file="hr705_demo.xml"/>
+  <worldbody>
+    <include file="bench.xml"/>
+    <body pos=".65 -.14 .873"><include file="jig.xml"/></body>
+    <body name="part" mocap="true" pos=".65 -.14 1.17">
+      <replicate count="16" euler="0 0 .392699">
+        <geom type="box" pos=".069 0 0" size=".024 .015 .033" rgba=".98 .55 .14 1"/>
+      </replicate>
+    </body>
+  </worldbody>
+</mujoco>

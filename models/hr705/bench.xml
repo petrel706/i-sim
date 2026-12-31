@@ -1,0 +1,11 @@
+<mujocoinclude>
+  <body name="workbench" pos=".67 0 .81">
+    <geom type="box" size=".32 .83 .033" rgba=".21 .30 .38 1"/>
+    <geom type="box" size=".323 .832 .006" pos="0 0 .037" rgba=".53 .64 .71 1"/>
+    <replicate count="2" offset=".55 0 0">
+      <replicate count="2" offset="0 1.50 0">
+        <geom type="box" pos="-.275 -.75 -.44" size=".027 .027 .423" rgba=".19 .27 .33 1"/>
+      </replicate>
+    </replicate>
+  </body>
+</mujocoinclude>

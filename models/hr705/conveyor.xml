@@ -1,0 +1,19 @@
+<mujoco model="HR705 conveyor preview">
+  <include file="hr705_demo.xml"/>
+  <worldbody>
+    <include file="bench.xml"/>
+    <body pos=".62 0 .884">
+      <geom type="box" size=".17 .82 .03" rgba=".038 .117 .148 1"/>
+      <replicate count="2" offset=".368 0 0">
+        <geom type="box" pos="-.184 0 0" size=".014 .822 .042" rgba=".1 .52 .57 1"/>
+      </replicate>
+      <replicate count="15" offset="0 .108 0">
+        <geom type="box" pos=".2 -.756 .01" size=".003 .009 .018" rgba="1 .68 .15 1"/>
+      </replicate>
+    </body>
+    <body name="part" mocap="true" pos=".62 -.69 .964">
+      <geom type="box" size=".085 .075 .05" rgba=".99 .46 .06 1"/>
+      <geom type="cylinder" pos="0 0 .052" size=".041 .004" rgba=".17 .2 .25 1"/>
+    </body>
+  </worldbody>
+</mujoco>

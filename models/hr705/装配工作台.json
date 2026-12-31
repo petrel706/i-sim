@@ -1,0 +1,81 @@
+{
+  "format": "isim.hr705.scene/1",
+  "objects": [
+    {
+      "uid": 1,
+      "kind": "box",
+      "name": "橙色障碍物",
+      "xyz": [
+        480.0,
+        -530.0,
+        1345.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        184.0,
+        190.0,
+        64.0
+      ],
+      "color": "#ff6117",
+      "contact": true
+    },
+    {
+      "uid": 2,
+      "kind": "bench",
+      "name": "工作台 2",
+      "xyz": [
+        840,
+        0,
+        810
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [],
+      "color": "",
+      "contact": true
+    },
+    {
+      "uid": 3,
+      "kind": "jig",
+      "name": "定位夹具 3",
+      "xyz": [
+        850,
+        -280,
+        873
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [],
+      "color": "",
+      "contact": true
+    },
+    {
+      "uid": 4,
+      "kind": "board",
+      "name": "PCB 电路板 4",
+      "xyz": [
+        850,
+        280,
+        860
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [],
+      "color": "",
+      "contact": true
+    }
+  ]
+}

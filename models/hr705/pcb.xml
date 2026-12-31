@@ -1,0 +1,18 @@
+<mujoco model="HR705 PCB preview">
+  <include file="hr705_demo.xml"/>
+  <worldbody>
+    <include file="bench.xml"/>
+    <body pos=".65 -.12 .876">
+      <geom type="box" size=".19 .225 .023" rgba=".08 .13 .20 1"/>
+      <replicate count="2" offset=".327 0 0">
+        <geom type="box" size=".012 .204 .03" pos="-.1635 0 .04" rgba=".13 .25 .34 1"/>
+      </replicate>
+      <replicate count="2" offset=".234 0 0">
+        <replicate count="2" offset="0 .306 0">
+          <geom type="cylinder" size=".012 .018" pos="-.117 -.153 .041" rgba=".88 .60 .11 1"/>
+        </replicate>
+      </replicate>
+    </body>
+    <body name="part" mocap="true" pos=".65 -.12 1.13"><include file="board.xml"/></body>
+  </worldbody>
+</mujoco>
